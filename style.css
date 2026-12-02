@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: #f5f0e8;
+    font-family: 'DM Sans', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 8%;
+    background: #090909;
+    border-bottom: 1px solid #29251e;
+}
+
+header h2 {
+    color: #d6b46a;
+    letter-spacing: 3px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c8c1b5;
+    margin-left: 28px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d6b46a;
+}
+
+.hero {
+    min-height: 620px;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, #292012 0%, #11100d 40%, #090909 75%);
+}
+
+.hero h1 {
+    max-width: 850px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #d6b46a;
+}
+
+.hero p {
+    max-width: 560px;
+    color: #aaa398;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 32px;
+    background: #d6b46a;
+    color: #090909;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #f0d18d;
+    transform: translateY(-3px);
+}
+
+section:not(.hero) {
+    padding: 100px 8%;
+    text-align: center;
+    border-bottom: 1px solid #24211c;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 22px;
+    color: #d6b46a;
+}
+
+section p {
+    color: #aaa398;
+    line-height: 1.9;
+}
+
+footer {
+    padding: 30px 15px;
+    text-align: center;
+    color: #8d867a;
+    background: #050505;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 22px 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 520px;
+    }
+
+    section:not(.hero) {
+        padding: 70px 20px;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+}
+
+/* Portfolio Section */
+#portfolio {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+#portfolio h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+#portfolio > p {
+    color: #aaa;
+    line-height: 1.8;
+}
+
+#portfolio .service-grid {
+    margin-top: 40px;
+}
+
+#portfolio .service-card {
+    text-align: left;
+    min-height: 150px;
+}
+
+#portfolio .service-card:hover {
+    transform: translateY(-6px);
+    border-color: #c9a45c;
+    transition: 0.3s ease;
+}
+
+/* Professional Contact Section */
+.contact-section {
+    text-align: center;
+    padding: 110px 8%;
+    background: #0d0d0d;
+}
+
+.contact-section .eyebrow {
+    color: #c9a45c;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.contact-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 18px 0;
+}
+
+.contact-section > p:not(.eyebrow) {
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.contact-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.whatsapp-btn {
+    background: transparent;
+    border: 1px solid #c9a45c;
+    color: #c9a45c;
+}
+
+.whatsapp-btn:hover {
+    background: #c9a45c;
+    color: #080808;
+}
+
