@@ -92,8 +92,15 @@
         <h2>Let's Create Something Great</h2>
         <p>Have a project in mind? Tell us about it. We'd love to hear from you.</p>
 
+        <form id="contactForm" class="contact-form" action="https://formspree.io/f/xnpvajrr" method="POST">
+            <input type="text" id="visitorName" name="name" placeholder="Your Name" required>
+            <input type="email" id="visitorEmail" name="email" placeholder="Your Email" required>
+            <textarea id="visitorMessage" name="message" placeholder="Tell us about your project..." rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
         <div class="contact-actions">
-            <a href="mailto:hello@example.com" class="btn">Send an Email</a>
             <a href="https://wa.me/8801XXXXXXXXX" class="btn whatsapp-btn" target="_blank" rel="noopener">WhatsApp Us</a>
         </div>
     </section>

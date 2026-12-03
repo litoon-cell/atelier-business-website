@@ -221,3 +221,52 @@ footer {
     color: #080808;
 }
 
+
+/* Contact Form */
+.contact-form {
+    max-width: 600px;
+    margin: 35px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 16px;
+    background: #171717;
+    border: 1px solid #38332b;
+    border-radius: 6px;
+    color: #fff;
+    font: inherit;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #c9a45c;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    cursor: pointer;
+    font: inherit;
+}
+
+
+/* Form Submission Status */
+#formStatus {
+    color: #c9a45c;
+    font-size: 14px;
+    margin-top: 12px;
+    min-height: 22px;
+}
+
+.contact-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
